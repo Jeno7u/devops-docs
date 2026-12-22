@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://Jeno7u.github.io/devops-docs/`.
+
+[Проверка ссылки](missing-page.md)
